@@ -1,0 +1,16 @@
+# FastAPI and web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# YOLO and computer vision
+torch>=2.6.0
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+
+# Data processing
+numpy>=1.24.0
+
+# AI analysis
+groq>=0.4.0
+python-dotenv>=1.0.0
